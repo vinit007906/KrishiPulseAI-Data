@@ -10,6 +10,9 @@
   "arrival_ma_7": null,
   "arrival_ma_14": 5.42,
   "data_date": "2026-12-18",
+  "forecast_base_price": 9350.0,
+  "latest_market_price_date": "2026-12-18",
+  "arrival_base_is_older": false,
   "forecast_date": "2027-01-01",
   "data_age_days": 1,
   "historical_demo": false,
@@ -23,5 +26,5 @@
     "Original Arrival: no trained model."
   ],
   "main_forecast_replaced": false,
-  "note": "Arrival-based predictions are experimental. They do not replace the main forecast or provide selling recommendations."
+  "note": "Arrival-based predictions are experimental. When available, the forecast uses the date of the paired price and arrival observations. They do not replace the main forecast or provide selling recommendations."
 }
