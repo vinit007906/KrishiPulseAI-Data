@@ -1,0 +1,56 @@
+{
+  "app": "KrishiPulse AI",
+  "generated_at": "2026-12-19T16:57:16.634080+05:30",
+  "latest_market_date": "2026-12-19",
+  "available_combinations": [
+    {
+      "market": "Akola",
+      "crop": "Cotton"
+    },
+    {
+      "market": "Akola",
+      "crop": "Onion"
+    },
+    {
+      "market": "Akola",
+      "crop": "Soybean"
+    },
+    {
+      "market": "Akola",
+      "crop": "Wheat"
+    },
+    {
+      "market": "Amravati",
+      "crop": "Cotton"
+    },
+    {
+      "market": "Amravati",
+      "crop": "Soybean"
+    },
+    {
+      "market": "Amravati",
+      "crop": "Wheat"
+    },
+    {
+      "market": "Nagpur",
+      "crop": "Onion"
+    },
+    {
+      "market": "Nagpur",
+      "crop": "Soybean"
+    },
+    {
+      "market": "Nagpur",
+      "crop": "Wheat"
+    }
+  ],
+  "forecast_days": [
+    7,
+    14
+  ],
+  "history_days": [
+    30,
+    60,
+    90
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "market": "Nagpur",
+  "crop": "Wheat",
+  "latest_arrival": 46.0,
+  "arrival_unit": "Metric Tonnes",
+  "latest_arrival_date": "2026-12-18",
+  "arrival_data_age_days": 1,
+  "latest_price": 3348.5,
+  "price_date": "2026-12-19",
+  "price_unit": "INR per quintal",
+  "recent_average_arrival": 60.73,
+  "previous_average_arrival": 51.93,
+  "arrival_change_percent": 16.94,
+  "recent_observations": 6,
+  "previous_observations": 6,
+  "supply_trend": "Increasing",
+  "insight": "Average reported arrivals: increasing compared with the previous week.",
+  "historical_demo": false,
+  "source": "AGMARKNET",
+  "arrival_quantity_integrated": false,
+  "note": "Descriptive supply analysis, not a price forecast. Missing observations are excluded."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "success",
+  "market": "Amravati",
+  "crop": "Soybean",
+  "forecast_days": 7,
+  "price_unit": "INR per quintal",
+  "latest_known_price": 7150.0,
+  "current_arrival": 188.2,
+  "arrival_unit": "Metric Tonnes",
+  "arrival_ma_7": null,
+  "arrival_ma_14": 351.57,
+  "data_date": "2026-12-18",
+  "forecast_date": "2026-12-25",
+  "data_age_days": 1,
+  "historical_demo": false,
+  "arrival_features_ready": false,
+  "missing_features": "Price_Lag_1, Price_MA_7, Price_Volatility_7, Arrival_MA_7, Arrival_Volatility_7",
+  "baseline_price": 7150.0,
+  "arrival_prediction_available": false,
+  "experimental_predictions": [],
+  "unavailable_reasons": [
+    "Optimized: no selected arrival ML model.",
+    "Original Arrival: no selected arrival ML model."
+  ],
+  "main_forecast_replaced": false,
+  "note": "Arrival-based predictions are experimental. They do not replace the main forecast or provide selling recommendations."
+}

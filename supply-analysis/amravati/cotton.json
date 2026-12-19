@@ -1,0 +1,22 @@
+{
+  "market": "Amravati",
+  "crop": "Cotton",
+  "latest_arrival": 5.5,
+  "arrival_unit": "Metric Tonnes",
+  "latest_arrival_date": "2026-12-18",
+  "arrival_data_age_days": 1,
+  "latest_price": 9350.0,
+  "price_date": "2026-12-18",
+  "price_unit": "INR per quintal",
+  "recent_average_arrival": 5.5,
+  "previous_average_arrival": 5.4,
+  "arrival_change_percent": null,
+  "recent_observations": 1,
+  "previous_observations": 5,
+  "supply_trend": "Insufficient data",
+  "insight": "More comparable arrival observations are needed.",
+  "historical_demo": false,
+  "source": "AGMARKNET",
+  "arrival_quantity_integrated": false,
+  "note": "Descriptive supply analysis, not a price forecast. Missing observations are excluded."
+}

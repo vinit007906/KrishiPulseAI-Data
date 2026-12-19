@@ -1,0 +1,27 @@
+{
+  "status": "success",
+  "market": "Nagpur",
+  "crop": "Soybean",
+  "forecast_days": 7,
+  "price_unit": "INR per quintal",
+  "latest_known_price": 7138.0,
+  "current_arrival": null,
+  "arrival_unit": "Metric Tonnes",
+  "arrival_ma_7": 27.96,
+  "arrival_ma_14": 37.43,
+  "data_date": "2026-12-19",
+  "forecast_date": "2026-12-26",
+  "data_age_days": 0,
+  "historical_demo": false,
+  "arrival_features_ready": false,
+  "missing_features": "Current_Arrival",
+  "baseline_price": 7138.0,
+  "arrival_prediction_available": false,
+  "experimental_predictions": [],
+  "unavailable_reasons": [
+    "Optimized: no selected arrival ML model.",
+    "Original Arrival: no selected arrival ML model."
+  ],
+  "main_forecast_replaced": false,
+  "note": "Arrival-based predictions are experimental. They do not replace the main forecast or provide selling recommendations."
+}

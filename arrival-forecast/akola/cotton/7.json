@@ -1,0 +1,27 @@
+{
+  "status": "success",
+  "market": "Akola",
+  "crop": "Cotton",
+  "forecast_days": 7,
+  "price_unit": "INR per quintal",
+  "latest_known_price": 9550.0,
+  "current_arrival": null,
+  "arrival_unit": "Metric Tonnes",
+  "arrival_ma_7": 9.88,
+  "arrival_ma_14": 10.68,
+  "data_date": "2026-12-19",
+  "forecast_date": "2026-12-26",
+  "data_age_days": 0,
+  "historical_demo": false,
+  "arrival_features_ready": false,
+  "missing_features": "Current_Arrival",
+  "baseline_price": 9550.0,
+  "arrival_prediction_available": false,
+  "experimental_predictions": [],
+  "unavailable_reasons": [
+    "Optimized: no trained model.",
+    "Original Arrival: no trained model."
+  ],
+  "main_forecast_replaced": false,
+  "note": "Arrival-based predictions are experimental. They do not replace the main forecast or provide selling recommendations."
+}

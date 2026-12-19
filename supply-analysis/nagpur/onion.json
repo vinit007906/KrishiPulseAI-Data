@@ -1,0 +1,22 @@
+{
+  "market": "Nagpur",
+  "crop": "Onion",
+  "latest_arrival": 308.0,
+  "arrival_unit": "Metric Tonnes",
+  "latest_arrival_date": "2026-12-17",
+  "arrival_data_age_days": 2,
+  "latest_price": 3562.5,
+  "price_date": "2026-12-19",
+  "price_unit": "INR per quintal",
+  "recent_average_arrival": 327.6,
+  "previous_average_arrival": 238.0,
+  "arrival_change_percent": 37.65,
+  "recent_observations": 5,
+  "previous_observations": 5,
+  "supply_trend": "Increasing",
+  "insight": "Average reported arrivals: increasing compared with the previous week.",
+  "historical_demo": false,
+  "source": "AGMARKNET",
+  "arrival_quantity_integrated": false,
+  "note": "Descriptive supply analysis, not a price forecast. Missing observations are excluded."
+}

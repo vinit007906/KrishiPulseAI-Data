@@ -1,0 +1,191 @@
+{
+  "market": "Akola",
+  "crop": "Cotton",
+  "arrival_unit": "Metric Tonnes",
+  "price_unit": "INR per quintal",
+  "latest_arrival_date": "2026-12-18",
+  "data_age_days": 1,
+  "historical_demo": false,
+  "reported_days": 35,
+  "total_arrival": 317.7,
+  "average_arrival": 9.08,
+  "source": "AGMARKNET",
+  "history": [
+    {
+      "date": "2026-11-03",
+      "arrival_quantity": 4.2,
+      "modal_price": 9300.0
+    },
+    {
+      "date": "2026-11-04",
+      "arrival_quantity": 4.8,
+      "modal_price": 9287.0
+    },
+    {
+      "date": "2026-11-05",
+      "arrival_quantity": 7.9,
+      "modal_price": 9260.0
+    },
+    {
+      "date": "2026-11-06",
+      "arrival_quantity": 11.6,
+      "modal_price": 9200.0
+    },
+    {
+      "date": "2026-11-07",
+      "arrival_quantity": 9.8,
+      "modal_price": 9200.0
+    },
+    {
+      "date": "2026-11-13",
+      "arrival_quantity": 9.0,
+      "modal_price": 9400.0
+    },
+    {
+      "date": "2026-11-14",
+      "arrival_quantity": 5.6,
+      "modal_price": 9400.0
+    },
+    {
+      "date": "2026-11-16",
+      "arrival_quantity": 5.2,
+      "modal_price": 9373.0
+    },
+    {
+      "date": "2026-11-17",
+      "arrival_quantity": 9.7,
+      "modal_price": 9550.0
+    },
+    {
+      "date": "2026-11-18",
+      "arrival_quantity": 9.5,
+      "modal_price": 9364.0
+    },
+    {
+      "date": "2026-11-19",
+      "arrival_quantity": 10.6,
+      "modal_price": 9502.0
+    },
+    {
+      "date": "2026-11-20",
+      "arrival_quantity": 10.1,
+      "modal_price": 9527.0
+    },
+    {
+      "date": "2026-11-21",
+      "arrival_quantity": 10.5,
+      "modal_price": 9504.0
+    },
+    {
+      "date": "2026-11-23",
+      "arrival_quantity": 5.2,
+      "modal_price": 9575.0
+    },
+    {
+      "date": "2026-11-24",
+      "arrival_quantity": 10.8,
+      "modal_price": 9600.0
+    },
+    {
+      "date": "2026-11-25",
+      "arrival_quantity": 5.4,
+      "modal_price": 9600.0
+    },
+    {
+      "date": "2026-11-26",
+      "arrival_quantity": 10.3,
+      "modal_price": 9600.0
+    },
+    {
+      "date": "2026-11-27",
+      "arrival_quantity": 10.2,
+      "modal_price": 9500.0
+    },
+    {
+      "date": "2026-11-28",
+      "arrival_quantity": 5.1,
+      "modal_price": 9550.0
+    },
+    {
+      "date": "2026-12-01",
+      "arrival_quantity": 6.1,
+      "modal_price": 9450.0
+    },
+    {
+      "date": "2026-12-02",
+      "arrival_quantity": 8.3,
+      "modal_price": 9525.0
+    },
+    {
+      "date": "2026-12-03",
+      "arrival_quantity": 9.8,
+      "modal_price": 9500.0
+    },
+    {
+      "date": "2026-12-04",
+      "arrival_quantity": 9.5,
+      "modal_price": 9500.0
+    },
+    {
+      "date": "2026-12-05",
+      "arrival_quantity": 11.0,
+      "modal_price": 9400.0
+    },
+    {
+      "date": "2026-12-07",
+      "arrival_quantity": 5.2,
+      "modal_price": 9600.0
+    },
+    {
+      "date": "2026-12-08",
+      "arrival_quantity": 9.0,
+      "modal_price": 9400.0
+    },
+    {
+      "date": "2026-12-09",
+      "arrival_quantity": 10.9,
+      "modal_price": 9400.0
+    },
+    {
+      "date": "2026-12-10",
+      "arrival_quantity": 8.2,
+      "modal_price": 9425.0
+    },
+    {
+      "date": "2026-12-11",
+      "arrival_quantity": 10.8,
+      "modal_price": 9405.0
+    },
+    {
+      "date": "2026-12-12",
+      "arrival_quantity": 24.0,
+      "modal_price": 9500.0
+    },
+    {
+      "date": "2026-12-14",
+      "arrival_quantity": 6.7,
+      "modal_price": 9612.0
+    },
+    {
+      "date": "2026-12-15",
+      "arrival_quantity": 10.0,
+      "modal_price": 9600.0
+    },
+    {
+      "date": "2026-12-16",
+      "arrival_quantity": 9.6,
+      "modal_price": 9600.0
+    },
+    {
+      "date": "2026-12-17",
+      "arrival_quantity": 11.4,
+      "modal_price": 9500.0
+    },
+    {
+      "date": "2026-12-18",
+      "arrival_quantity": 11.7,
+      "modal_price": 9500.0
+    }
+  ],
+  "note": "Only reported observations are included. Missing dates are not zero arrivals."
+}

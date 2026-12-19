@@ -1,0 +1,111 @@
+{
+  "market": "Amravati",
+  "crop": "Soybean",
+  "arrival_unit": "Metric Tonnes",
+  "price_unit": "INR per quintal",
+  "latest_arrival_date": "2026-12-18",
+  "data_age_days": 1,
+  "historical_demo": false,
+  "reported_days": 19,
+  "total_arrival": 8678.5,
+  "average_arrival": 456.76,
+  "source": "AGMARKNET",
+  "history": [
+    {
+      "date": "2026-11-19",
+      "arrival_quantity": 464.2,
+      "modal_price": 7550.0
+    },
+    {
+      "date": "2026-11-20",
+      "arrival_quantity": 488.2,
+      "modal_price": 7575.0
+    },
+    {
+      "date": "2026-11-21",
+      "arrival_quantity": 476.8,
+      "modal_price": 7650.0
+    },
+    {
+      "date": "2026-11-23",
+      "arrival_quantity": 598.9,
+      "modal_price": 7650.0
+    },
+    {
+      "date": "2026-11-25",
+      "arrival_quantity": 768.2,
+      "modal_price": 7600.0
+    },
+    {
+      "date": "2026-11-26",
+      "arrival_quantity": 627.9,
+      "modal_price": 7532.0
+    },
+    {
+      "date": "2026-11-27",
+      "arrival_quantity": 483.7,
+      "modal_price": 7350.0
+    },
+    {
+      "date": "2026-11-28",
+      "arrival_quantity": 427.0,
+      "modal_price": 7425.0
+    },
+    {
+      "date": "2026-11-30",
+      "arrival_quantity": 472.3,
+      "modal_price": 7450.0
+    },
+    {
+      "date": "2026-12-01",
+      "arrival_quantity": 489.6,
+      "modal_price": 7450.0
+    },
+    {
+      "date": "2026-12-02",
+      "arrival_quantity": 424.5,
+      "modal_price": 7350.0
+    },
+    {
+      "date": "2026-12-03",
+      "arrival_quantity": 399.6,
+      "modal_price": 7450.0
+    },
+    {
+      "date": "2026-12-04",
+      "arrival_quantity": 448.2,
+      "modal_price": 7425.0
+    },
+    {
+      "date": "2026-12-05",
+      "arrival_quantity": 345.8,
+      "modal_price": 7775.0
+    },
+    {
+      "date": "2026-12-07",
+      "arrival_quantity": 404.5,
+      "modal_price": 7325.0
+    },
+    {
+      "date": "2026-12-08",
+      "arrival_quantity": 447.8,
+      "modal_price": 7281.0
+    },
+    {
+      "date": "2026-12-09",
+      "arrival_quantity": 392.0,
+      "modal_price": 7217.0
+    },
+    {
+      "date": "2026-12-10",
+      "arrival_quantity": 331.1,
+      "modal_price": 7025.0
+    },
+    {
+      "date": "2026-12-18",
+      "arrival_quantity": 188.2,
+      "modal_price": 7150.0
+    }
+  ],
+  "note": "Only reported observations are included. Missing dates are not zero arrivals."
+}

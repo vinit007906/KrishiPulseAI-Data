@@ -1,0 +1,22 @@
+{
+  "market": "Amravati",
+  "crop": "Wheat",
+  "latest_arrival": 1.8,
+  "arrival_unit": "Metric Tonnes",
+  "latest_arrival_date": "2026-12-18",
+  "arrival_data_age_days": 1,
+  "latest_price": 2807.0,
+  "price_date": "2026-12-19",
+  "price_unit": "INR per quintal",
+  "recent_average_arrival": 1.8,
+  "previous_average_arrival": 4.8,
+  "arrival_change_percent": null,
+  "recent_observations": 1,
+  "previous_observations": 5,
+  "supply_trend": "Insufficient data",
+  "insight": "More comparable arrival observations are needed.",
+  "historical_demo": false,
+  "source": "AGMARKNET",
+  "arrival_quantity_integrated": false,
+  "note": "Descriptive supply analysis, not a price forecast. Missing observations are excluded."
+}

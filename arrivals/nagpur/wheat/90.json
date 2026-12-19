@@ -1,0 +1,341 @@
+{
+  "market": "Nagpur",
+  "crop": "Wheat",
+  "arrival_unit": "Metric Tonnes",
+  "price_unit": "INR per quintal",
+  "latest_arrival_date": "2026-12-18",
+  "data_age_days": 1,
+  "historical_demo": false,
+  "reported_days": 65,
+  "total_arrival": 5533.4,
+  "average_arrival": 85.13,
+  "source": "AGMARKNET",
+  "history": [
+    {
+      "date": "2026-09-21",
+      "arrival_quantity": 152.2,
+      "modal_price": 3086.0
+    },
+    {
+      "date": "2026-09-22",
+      "arrival_quantity": 173.3,
+      "modal_price": 3084.0
+    },
+    {
+      "date": "2026-09-23",
+      "arrival_quantity": 123.6,
+      "modal_price": 3068.0
+    },
+    {
+      "date": "2026-09-24",
+      "arrival_quantity": 69.7,
+      "modal_price": 3067.0
+    },
+    {
+      "date": "2026-09-25",
+      "arrival_quantity": 98.5,
+      "modal_price": 3065.0
+    },
+    {
+      "date": "2026-09-28",
+      "arrival_quantity": 117.4,
+      "modal_price": 3039.5
+    },
+    {
+      "date": "2026-09-29",
+      "arrival_quantity": 105.1,
+      "modal_price": 3023.5
+    },
+    {
+      "date": "2026-09-30",
+      "arrival_quantity": 60.8,
+      "modal_price": 3063.5
+    },
+    {
+      "date": "2026-10-01",
+      "arrival_quantity": 84.0,
+      "modal_price": 3058.0
+    },
+    {
+      "date": "2026-10-03",
+      "arrival_quantity": 94.1,
+      "modal_price": 3067.0
+    },
+    {
+      "date": "2026-10-05",
+      "arrival_quantity": 116.3,
+      "modal_price": 3065.5
+    },
+    {
+      "date": "2026-10-06",
+      "arrival_quantity": 101.6,
+      "modal_price": 3068.5
+    },
+    {
+      "date": "2026-10-07",
+      "arrival_quantity": 87.2,
+      "modal_price": 3062.0
+    },
+    {
+      "date": "2026-10-09",
+      "arrival_quantity": 96.4,
+      "modal_price": 3060.5
+    },
+    {
+      "date": "2026-10-10",
+      "arrival_quantity": 65.2,
+      "modal_price": 3071.0
+    },
+    {
+      "date": "2026-10-13",
+      "arrival_quantity": 90.6,
+      "modal_price": 3085.0
+    },
+    {
+      "date": "2026-10-14",
+      "arrival_quantity": 57.3,
+      "modal_price": 2720.0
+    },
+    {
+      "date": "2026-10-15",
+      "arrival_quantity": 65.6,
+      "modal_price": 3013.0
+    },
+    {
+      "date": "2026-10-16",
+      "arrival_quantity": 52.8,
+      "modal_price": 2748.0
+    },
+    {
+      "date": "2026-10-17",
+      "arrival_quantity": 72.2,
+      "modal_price": 2752.0
+    },
+    {
+      "date": "2026-10-19",
+      "arrival_quantity": 90.0,
+      "modal_price": 2779.0
+    },
+    {
+      "date": "2026-10-21",
+      "arrival_quantity": 126.6,
+      "modal_price": 2752.0
+    },
+    {
+      "date": "2026-10-22",
+      "arrival_quantity": 53.7,
+      "modal_price": 3103.0
+    },
+    {
+      "date": "2026-10-23",
+      "arrival_quantity": 65.1,
+      "modal_price": 3113.5
+    },
+    {
+      "date": "2026-10-24",
+      "arrival_quantity": 103.8,
+      "modal_price": 3153.5
+    },
+    {
+      "date": "2026-10-26",
+      "arrival_quantity": 91.3,
+      "modal_price": 3188.5
+    },
+    {
+      "date": "2026-10-27",
+      "arrival_quantity": 108.3,
+      "modal_price": 3700.0
+    },
+    {
+      "date": "2026-10-28",
+      "arrival_quantity": 118.4,
+      "modal_price": 3218.5
+    },
+    {
+      "date": "2026-10-29",
+      "arrival_quantity": 78.7,
+      "modal_price": 3200.5
+    },
+    {
+      "date": "2026-10-30",
+      "arrival_quantity": 67.0,
+      "modal_price": 3200.0
+    },
+    {
+      "date": "2026-10-31",
+      "arrival_quantity": 70.1,
+      "modal_price": 3215.0
+    },
+    {
+      "date": "2026-11-02",
+      "arrival_quantity": 145.8,
+      "modal_price": 3203.5
+    },
+    {
+      "date": "2026-11-03",
+      "arrival_quantity": 118.2,
+      "modal_price": 3209.5
+    },
+    {
+      "date": "2026-11-04",
+      "arrival_quantity": 97.7,
+      "modal_price": 3206.0
+    },
+    {
+      "date": "2026-11-05",
+      "arrival_quantity": 74.1,
+      "modal_price": 3201.0
+    },
+    {
+      "date": "2026-11-06",
+      "arrival_quantity": 93.5,
+      "modal_price": 3209.5
+    },
+    {
+      "date": "2026-11-07",
+      "arrival_quantity": 55.5,
+      "modal_price": 3206.5
+    },
+    {
+      "date": "2026-11-09",
+      "arrival_quantity": 27.7,
+      "modal_price": 3118.5
+    },
+    {
+      "date": "2026-11-17",
+      "arrival_quantity": 155.9,
+      "modal_price": 3306.5
+    },
+    {
+      "date": "2026-11-18",
+      "arrival_quantity": 125.5,
+      "modal_price": 3221.5
+    },
+    {
+      "date": "2026-11-19",
+      "arrival_quantity": 133.1,
+      "modal_price": 3378.5
+    },
+    {
+      "date": "2026-11-20",
+      "arrival_quantity": 61.5,
+      "modal_price": 3223.5
+    },
+    {
+      "date": "2026-11-21",
+      "arrival_quantity": 76.1,
+      "modal_price": 3376.5
+    },
+    {
+      "date": "2026-11-23",
+      "arrival_quantity": 62.4,
+      "modal_price": 3386.5
+    },
+    {
+      "date": "2026-11-25",
+      "arrival_quantity": 100.2,
+      "modal_price": 3376.0
+    },
+    {
+      "date": "2026-11-26",
+      "arrival_quantity": 88.4,
+      "modal_price": 3377.0
+    },
+    {
+      "date": "2026-11-27",
+      "arrival_quantity": 56.1,
+      "modal_price": 3238.5
+    },
+    {
+      "date": "2026-11-28",
+      "arrival_quantity": 101.2,
+      "modal_price": 3373.5
+    },
+    {
+      "date": "2026-11-30",
+      "arrival_quantity": 63.6,
+      "modal_price": 3379.0
+    },
+    {
+      "date": "2026-12-01",
+      "arrival_quantity": 135.3,
+      "modal_price": 3379.0
+    },
+    {
+      "date": "2026-12-02",
+      "arrival_quantity": 99.8,
+      "modal_price": 3377.5
+    },
+    {
+      "date": "2026-12-03",
+      "arrival_quantity": 52.5,
+      "modal_price": 3337.0
+    },
+    {
+      "date": "2026-12-04",
+      "arrival_quantity": 76.4,
+      "modal_price": 3369.0
+    },
+    {
+      "date": "2026-12-05",
+      "arrival_quantity": 30.1,
+      "modal_price": 3355.0
+    },
+    {
+      "date": "2026-12-07",
+      "arrival_quantity": 36.8,
+      "modal_price": 3209.0
+    },
+    {
+      "date": "2026-12-08",
+      "arrival_quantity": 85.9,
+      "modal_price": 3370.5
+    },
+    {
+      "date": "2026-12-09",
+      "arrival_quantity": 53.7,
+      "modal_price": 3366.0
+    },
+    {
+      "date": "2026-12-10",
+      "arrival_quantity": 65.7,
+      "modal_price": 3209.5
+    },
+    {
+      "date": "2026-12-11",
+      "arrival_quantity": 39.4,
+      "modal_price": 3341.0
+    },
+    {
+      "date": "2026-12-12",
+      "arrival_quantity": 70.1,
+      "modal_price": 3360.0
+    },
+    {
+      "date": "2026-12-14",
+      "arrival_quantity": 52.6,
+      "modal_price": 3356.0
+    },
+    {
+      "date": "2026-12-15",
+      "arrival_quantity": 94.3,
+      "modal_price": 3335.0
+    },
+    {
+      "date": "2026-12-16",
+      "arrival_quantity": 52.3,
+      "modal_price": 3356.0
+    },
+    {
+      "date": "2026-12-17",
+      "arrival_quantity": 49.1,
+      "modal_price": 3348.5
+    },
+    {
+      "date": "2026-12-18",
+      "arrival_quantity": 46.0,
+      "modal_price": 3353.5
+    }
+  ],
+  "note": "Only reported observations are included. Missing dates are not zero arrivals."
+}

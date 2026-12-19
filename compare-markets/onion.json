@@ -1,0 +1,22 @@
+{
+  "crop": "Onion",
+  "price_unit": "INR per quintal",
+  "markets": [
+    {
+      "market": "Nagpur",
+      "price": 3562.5,
+      "date": "2026-12-19",
+      "data_age_days": 0
+    },
+    {
+      "market": "Akola",
+      "price": 1500.0,
+      "date": "2026-12-19",
+      "data_age_days": 0
+    }
+  ],
+  "highest_recorded_price_market": "Nagpur",
+  "historical_demo": false,
+  "same_date": true,
+  "note": "Prices may be from different dates. Verify current prices before selling."
+}
