@@ -13,7 +13,7 @@
   "advice": "Prices may decrease. Compare current market offers before selling.",
   "data_date": "2026-12-19",
   "forecast_date": "2026-12-26",
-  "data_age_days": 0,
+  "data_age_days": 1,
   "historical_demo": false,
   "data_source": "India API",
   "recent_trading_days": 25,
