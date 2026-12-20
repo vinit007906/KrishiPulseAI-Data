@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "success",
-  "generated_at": "2026-12-20T19:26:50.022464+05:30",
+  "generated_at": "2026-12-20T20:32:15.203510+05:30",
   "days_requested": 30,
   "source": "AGMARKNET via India API (api.dharun.dev)",
   "price_unit": "INR per quintal",
-  "record_count": 924,
+  "record_count": 927,
   "series_count": 83,
   "issues": [],
   "note": "Reported market labels are not necessarily scientific cultivars. Missing days are not filled. No predictions are generated.",
@@ -5641,15 +5641,15 @@
       "crop": "Cotton",
       "variety": "Desi",
       "grade": "Local",
-      "latest_date": "2026-12-19",
-      "data_age_days": 1,
+      "latest_date": "2026-12-20",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 9150.0,
+        "min_price": 9250.0,
         "max_price": 9335.0,
-        "modal_price": 9250.0
+        "modal_price": 9300.0
       },
-      "reported_days": 18,
+      "reported_days": 19,
       "history": [
         {
           "date": "2026-11-21",
@@ -5776,6 +5776,13 @@
           "min_price": 9150.0,
           "max_price": 9335.0,
           "modal_price": 9250.0
+        },
+        {
+          "date": "2026-12-20",
+          "status": "reported",
+          "min_price": 9250.0,
+          "max_price": 9335.0,
+          "modal_price": 9300.0
         }
       ],
       "forecast_available": false
@@ -5786,15 +5793,15 @@
       "crop": "Soybean",
       "variety": "Other",
       "grade": "Local",
-      "latest_date": "2026-12-10",
-      "data_age_days": 10,
+      "latest_date": "2026-12-20",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
-        "max_price": 7200.0,
-        "modal_price": 7100.0
+        "max_price": 7100.0,
+        "modal_price": 7050.0
       },
-      "reported_days": 8,
+      "reported_days": 9,
       "history": [
         {
           "date": "2026-11-25",
@@ -5851,6 +5858,13 @@
           "min_price": 7000.0,
           "max_price": 7200.0,
           "modal_price": 7100.0
+        },
+        {
+          "date": "2026-12-20",
+          "status": "reported",
+          "min_price": 7000.0,
+          "max_price": 7100.0,
+          "modal_price": 7050.0
         }
       ],
       "forecast_available": false
@@ -6958,15 +6972,15 @@
       "crop": "Onion",
       "variety": "Unhali",
       "grade": "Local",
-      "latest_date": "2026-12-17",
-      "data_age_days": 3,
+      "latest_date": "2026-12-20",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2000.0,
         "max_price": 2400.0,
         "modal_price": 2200.0
       },
-      "reported_days": 13,
+      "reported_days": 14,
       "history": [
         {
           "date": "2026-11-22",
@@ -7054,6 +7068,13 @@
         },
         {
           "date": "2026-12-17",
+          "status": "reported",
+          "min_price": 2000.0,
+          "max_price": 2400.0,
+          "modal_price": 2200.0
+        },
+        {
+          "date": "2026-12-20",
           "status": "reported",
           "min_price": 2000.0,
           "max_price": 2400.0,
