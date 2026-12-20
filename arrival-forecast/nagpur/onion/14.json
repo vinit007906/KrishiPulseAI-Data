@@ -14,7 +14,7 @@
   "latest_market_price_date": "2026-12-19",
   "arrival_base_is_older": true,
   "forecast_date": "2026-12-31",
-  "data_age_days": 3,
+  "data_age_days": 4,
   "historical_demo": false,
   "arrival_features_ready": true,
   "missing_features": "",
