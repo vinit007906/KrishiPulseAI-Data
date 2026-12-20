@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "success",
-  "generated_at": "2026-12-20T20:32:15.203510+05:30",
+  "generated_at": "2026-12-20T21:40:26.654024+05:30",
   "days_requested": 30,
   "source": "AGMARKNET via India API (api.dharun.dev)",
   "price_unit": "INR per quintal",
