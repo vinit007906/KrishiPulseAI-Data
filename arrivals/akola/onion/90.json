@@ -4,7 +4,7 @@
   "arrival_unit": "Metric Tonnes",
   "price_unit": "INR per quintal",
   "latest_arrival_date": "2026-12-18",
-  "data_age_days": 4,
+  "data_age_days": 5,
   "historical_demo": false,
   "reported_days": 69,
   "total_arrival": 4071.1,
