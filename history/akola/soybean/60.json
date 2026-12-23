@@ -2,13 +2,9 @@
   "market": "Akola",
   "crop": "Soybean",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-22",
+  "latest_data_date": "2026-12-23",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-10-24",
-      "price": 6880.0
-    },
     {
       "date": "2026-10-26",
       "price": 7000.0
@@ -180,6 +176,10 @@
     {
       "date": "2026-12-22",
       "price": 7295.0
+    },
+    {
+      "date": "2026-12-23",
+      "price": 7265.0
     }
   ]
 }

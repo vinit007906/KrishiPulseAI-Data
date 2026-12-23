@@ -2,13 +2,9 @@
   "market": "Nagpur",
   "crop": "Wheat",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-22",
+  "latest_data_date": "2026-12-23",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-10-24",
-      "price": 3153.5
-    },
     {
       "date": "2026-10-26",
       "price": 3188.5
@@ -180,6 +176,10 @@
     {
       "date": "2026-12-22",
       "price": 3360.0
+    },
+    {
+      "date": "2026-12-23",
+      "price": 3350.0
     }
   ]
 }
