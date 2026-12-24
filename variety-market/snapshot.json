@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "status": "success",
-  "generated_at": "2026-12-24T01:35:33.596029+05:30",
+  "generated_at": "2026-12-24T19:12:16.500830+05:30",
   "days_requested": 30,
   "source": "AGMARKNET via India API (api.dharun.dev)",
   "price_unit": "INR per quintal",
-  "record_count": 918,
-  "series_count": 84,
+  "record_count": 943,
+  "series_count": 85,
   "issues": [],
   "note": "Reported market labels are not necessarily scientific cultivars. Missing days are not filled. No predictions are generated.",
   "series": [
@@ -16,15 +16,15 @@
       "crop": "Cotton",
       "variety": "Desi",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9500.0,
         "max_price": 9900.0,
         "modal_price": 9700.0
       },
-      "reported_days": 22,
+      "reported_days": 23,
       "history": [
         {
           "date": "2026-11-25",
@@ -179,6 +179,13 @@
           "min_price": 9500.0,
           "max_price": 9900.0,
           "modal_price": 9700.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9500.0,
+          "max_price": 9900.0,
+          "modal_price": 9700.0
         }
       ],
       "forecast_available": false
@@ -189,15 +196,15 @@
       "crop": "Cotton",
       "variety": "Desi",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 9450.0,
+        "min_price": 9650.0,
         "max_price": 9700.0,
-        "modal_price": 9575.0
+        "modal_price": 9675.0
       },
-      "reported_days": 24,
+      "reported_days": 25,
       "history": [
         {
           "date": "2026-11-25",
@@ -366,6 +373,13 @@
           "min_price": 9450.0,
           "max_price": 9700.0,
           "modal_price": 9575.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9650.0,
+          "max_price": 9700.0,
+          "modal_price": 9675.0
         }
       ],
       "forecast_available": false
@@ -570,15 +584,15 @@
       "crop": "Soybean",
       "variety": "Yellow",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 6155.0,
-        "max_price": 7380.0,
-        "modal_price": 7265.0
+        "min_price": 6325.0,
+        "max_price": 7330.0,
+        "modal_price": 7255.0
       },
-      "reported_days": 23,
+      "reported_days": 24,
       "history": [
         {
           "date": "2026-11-25",
@@ -740,6 +754,13 @@
           "min_price": 6155.0,
           "max_price": 7380.0,
           "modal_price": 7265.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 6325.0,
+          "max_price": 7330.0,
+          "modal_price": 7255.0
         }
       ],
       "forecast_available": false
@@ -750,15 +771,15 @@
       "crop": "Wheat",
       "variety": "Other",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 2610.0,
-        "max_price": 3000.0,
+        "min_price": 2700.0,
+        "max_price": 2900.0,
         "modal_price": 2705.0
       },
-      "reported_days": 24,
+      "reported_days": 25,
       "history": [
         {
           "date": "2026-11-26",
@@ -927,6 +948,13 @@
           "min_price": 2610.0,
           "max_price": 3000.0,
           "modal_price": 2705.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2700.0,
+          "max_price": 2900.0,
+          "modal_price": 2705.0
         }
       ],
       "forecast_available": false
@@ -970,15 +998,15 @@
       "crop": "Wheat",
       "variety": "Sharbati",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 3200.0,
         "max_price": 4150.0,
-        "modal_price": 3625.0
+        "modal_price": 3675.0
       },
-      "reported_days": 20,
+      "reported_days": 21,
       "history": [
         {
           "date": "2026-11-25",
@@ -1119,6 +1147,13 @@
           "min_price": 3200.0,
           "max_price": 4150.0,
           "modal_price": 3625.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 3200.0,
+          "max_price": 4150.0,
+          "modal_price": 3675.0
         }
       ],
       "forecast_available": false
@@ -1434,15 +1469,15 @@
       "crop": "Soybean",
       "variety": "Yellow",
       "grade": "FAQ",
-      "latest_date": "2026-12-22",
-      "data_age_days": 2,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 6800.0,
-        "max_price": 7450.0,
-        "modal_price": 7125.0
+        "max_price": 7435.0,
+        "modal_price": 7120.0
       },
-      "reported_days": 24,
+      "reported_days": 25,
       "history": [
         {
           "date": "2026-11-25",
@@ -1611,6 +1646,13 @@
           "min_price": 6800.0,
           "max_price": 7450.0,
           "modal_price": 7125.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 6800.0,
+          "max_price": 7435.0,
+          "modal_price": 7120.0
         }
       ],
       "forecast_available": false
@@ -1621,15 +1663,15 @@
       "crop": "Wheat",
       "variety": "Other",
       "grade": "FAQ",
-      "latest_date": "2026-12-21",
-      "data_age_days": 3,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 2610.0,
-        "max_price": 2700.0,
-        "modal_price": 2655.0
+        "min_price": 2650.0,
+        "max_price": 2870.0,
+        "modal_price": 2760.0
       },
-      "reported_days": 18,
+      "reported_days": 19,
       "history": [
         {
           "date": "2026-11-25",
@@ -1756,6 +1798,13 @@
           "min_price": 2610.0,
           "max_price": 2700.0,
           "modal_price": 2655.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2650.0,
+          "max_price": 2870.0,
+          "modal_price": 2760.0
         }
       ],
       "forecast_available": false
@@ -1858,15 +1907,15 @@
       "crop": "Soybean",
       "variety": "Yellow",
       "grade": "FAQ",
-      "latest_date": "2026-12-22",
-      "data_age_days": 2,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 6900.0,
         "max_price": 7300.0,
-        "modal_price": 7210.0
+        "modal_price": 7220.0
       },
-      "reported_days": 12,
+      "reported_days": 13,
       "history": [
         {
           "date": "2026-11-26",
@@ -1951,6 +2000,13 @@
           "min_price": 6900.0,
           "max_price": 7300.0,
           "modal_price": 7210.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 6900.0,
+          "max_price": 7300.0,
+          "modal_price": 7220.0
         }
       ],
       "forecast_available": false
@@ -2022,15 +2078,15 @@
       "crop": "Wheat",
       "variety": "Other",
       "grade": "Non-FAQ",
-      "latest_date": "2026-12-22",
-      "data_age_days": 2,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 2200.0,
+        "min_price": 2350.0,
         "max_price": 2600.0,
-        "modal_price": 2510.0
+        "modal_price": 2540.0
       },
-      "reported_days": 6,
+      "reported_days": 7,
       "history": [
         {
           "date": "2026-12-03",
@@ -2073,6 +2129,13 @@
           "min_price": 2200.0,
           "max_price": 2600.0,
           "modal_price": 2510.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2350.0,
+          "max_price": 2600.0,
+          "modal_price": 2540.0
         }
       ],
       "forecast_available": false
@@ -2514,15 +2577,15 @@
       "crop": "Cotton",
       "variety": "Other",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9200.0,
-        "max_price": 9425.0,
-        "modal_price": 9312.0
+        "max_price": 9450.0,
+        "modal_price": 9325.0
       },
-      "reported_days": 19,
+      "reported_days": 20,
       "history": [
         {
           "date": "2026-11-25",
@@ -2656,6 +2719,13 @@
           "min_price": 9200.0,
           "max_price": 9425.0,
           "modal_price": 9312.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9200.0,
+          "max_price": 9450.0,
+          "modal_price": 9325.0
         }
       ],
       "forecast_available": false
@@ -2666,15 +2736,15 @@
       "crop": "Soybean",
       "variety": "Other",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 7050.0,
-        "max_price": 7310.0,
-        "modal_price": 7180.0
+        "min_price": 6800.0,
+        "max_price": 7302.0,
+        "modal_price": 7051.0
       },
-      "reported_days": 19,
+      "reported_days": 20,
       "history": [
         {
           "date": "2026-11-25",
@@ -2808,6 +2878,13 @@
           "min_price": 7050.0,
           "max_price": 7310.0,
           "modal_price": 7180.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 6800.0,
+          "max_price": 7302.0,
+          "modal_price": 7051.0
         }
       ],
       "forecast_available": false
@@ -2818,15 +2895,15 @@
       "crop": "Wheat",
       "variety": "Other",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2610.0,
-        "max_price": 2965.0,
-        "modal_price": 2787.0
+        "max_price": 3000.0,
+        "modal_price": 2805.0
       },
-      "reported_days": 19,
+      "reported_days": 20,
       "history": [
         {
           "date": "2026-11-25",
@@ -2960,6 +3037,13 @@
           "min_price": 2610.0,
           "max_price": 2965.0,
           "modal_price": 2787.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2610.0,
+          "max_price": 3000.0,
+          "modal_price": 2805.0
         }
       ],
       "forecast_available": false
@@ -4797,15 +4881,15 @@
       "crop": "Onion",
       "variety": "Red",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 2000.0,
+        "min_price": 3000.0,
         "max_price": 3000.0,
-        "modal_price": 2666.0
+        "modal_price": 3000.0
       },
-      "reported_days": 19,
+      "reported_days": 20,
       "history": [
         {
           "date": "2026-11-25",
@@ -4939,6 +5023,39 @@
           "min_price": 2000.0,
           "max_price": 3000.0,
           "modal_price": 2666.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 3000.0,
+          "max_price": 3000.0,
+          "modal_price": 3000.0
+        }
+      ],
+      "forecast_available": false
+    },
+    {
+      "district": "Nagpur",
+      "market": "APMC Hingna",
+      "crop": "Onion",
+      "variety": "White",
+      "grade": "Local",
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
+      "latest_status": "reported",
+      "latest_prices": {
+        "min_price": 2000.0,
+        "max_price": 2000.0,
+        "modal_price": 2000.0
+      },
+      "reported_days": 1,
+      "history": [
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2000.0,
+          "max_price": 2000.0,
+          "modal_price": 2000.0
         }
       ],
       "forecast_available": false
@@ -4975,15 +5092,15 @@
       "crop": "Onion",
       "variety": "Local",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 2500.0,
-        "max_price": 3000.0,
-        "modal_price": 2750.0
+        "min_price": 2000.0,
+        "max_price": 2500.0,
+        "modal_price": 2350.0
       },
-      "reported_days": 20,
+      "reported_days": 21,
       "history": [
         {
           "date": "2026-11-25",
@@ -5124,6 +5241,13 @@
           "min_price": 2500.0,
           "max_price": 3000.0,
           "modal_price": 2750.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2000.0,
+          "max_price": 2500.0,
+          "modal_price": 2350.0
         }
       ],
       "forecast_available": false
@@ -5134,15 +5258,15 @@
       "crop": "Cotton",
       "variety": "Desi",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9000.0,
         "max_price": 9350.0,
         "modal_price": 9200.0
       },
-      "reported_days": 25,
+      "reported_days": 26,
       "history": [
         {
           "date": "2026-11-25",
@@ -5318,6 +5442,13 @@
           "min_price": 9000.0,
           "max_price": 9350.0,
           "modal_price": 9200.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9000.0,
+          "max_price": 9350.0,
+          "modal_price": 9200.0
         }
       ],
       "forecast_available": false
@@ -5328,15 +5459,15 @@
       "crop": "Soybean",
       "variety": "Yellow",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 7225.0,
-        "max_price": 7350.0,
-        "modal_price": 7300.0
+        "min_price": 7000.0,
+        "max_price": 7376.0,
+        "modal_price": 7100.0
       },
-      "reported_days": 24,
+      "reported_days": 25,
       "history": [
         {
           "date": "2026-11-25",
@@ -5505,6 +5636,13 @@
           "min_price": 7225.0,
           "max_price": 7350.0,
           "modal_price": 7300.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 7000.0,
+          "max_price": 7376.0,
+          "modal_price": 7100.0
         }
       ],
       "forecast_available": false
@@ -5899,15 +6037,15 @@
       "crop": "Onion",
       "variety": "Red",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2000.0,
         "max_price": 3000.0,
         "modal_price": 2750.0
       },
-      "reported_days": 21,
+      "reported_days": 22,
       "history": [
         {
           "date": "2026-11-25",
@@ -6055,6 +6193,13 @@
           "min_price": 2000.0,
           "max_price": 3000.0,
           "modal_price": 2750.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2000.0,
+          "max_price": 3000.0,
+          "modal_price": 2750.0
         }
       ],
       "forecast_available": false
@@ -6065,15 +6210,15 @@
       "crop": "Onion",
       "variety": "White",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 1500.0,
         "max_price": 2500.0,
         "modal_price": 2250.0
       },
-      "reported_days": 21,
+      "reported_days": 22,
       "history": [
         {
           "date": "2026-11-25",
@@ -6221,6 +6366,13 @@
           "min_price": 1500.0,
           "max_price": 2500.0,
           "modal_price": 2250.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 1500.0,
+          "max_price": 2500.0,
+          "modal_price": 2250.0
         }
       ],
       "forecast_available": false
@@ -6231,15 +6383,15 @@
       "crop": "Soybean",
       "variety": "Other",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
-        "max_price": 7300.0,
-        "modal_price": 7225.0
+        "max_price": 7350.0,
+        "modal_price": 7262.0
       },
-      "reported_days": 24,
+      "reported_days": 25,
       "history": [
         {
           "date": "2026-11-25",
@@ -6408,6 +6560,13 @@
           "min_price": 7000.0,
           "max_price": 7300.0,
           "modal_price": 7225.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 7000.0,
+          "max_price": 7350.0,
+          "modal_price": 7262.0
         }
       ],
       "forecast_available": false
@@ -6418,15 +6577,15 @@
       "crop": "Wheat",
       "variety": "Other",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2700.0,
-        "max_price": 3100.0,
-        "modal_price": 3000.0
+        "max_price": 3150.0,
+        "modal_price": 3037.0
       },
-      "reported_days": 25,
+      "reported_days": 26,
       "history": [
         {
           "date": "2026-11-25",
@@ -6602,6 +6761,13 @@
           "min_price": 2700.0,
           "max_price": 3100.0,
           "modal_price": 3000.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2700.0,
+          "max_price": 3150.0,
+          "modal_price": 3037.0
         }
       ],
       "forecast_available": false
@@ -6612,15 +6778,15 @@
       "crop": "Wheat",
       "variety": "Sharbati",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 3400.0,
         "max_price": 3800.0,
         "modal_price": 3700.0
       },
-      "reported_days": 25,
+      "reported_days": 26,
       "history": [
         {
           "date": "2026-11-25",
@@ -6792,6 +6958,13 @@
         },
         {
           "date": "2026-12-23",
+          "status": "reported",
+          "min_price": 3400.0,
+          "max_price": 3800.0,
+          "modal_price": 3700.0
+        },
+        {
+          "date": "2026-12-24",
           "status": "reported",
           "min_price": 3400.0,
           "max_price": 3800.0,
@@ -7134,15 +7307,15 @@
       "crop": "Cotton",
       "variety": "Other",
       "grade": "Local",
-      "latest_date": "2026-12-22",
-      "data_age_days": 2,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9100.0,
         "max_price": 9200.0,
         "modal_price": 9150.0
       },
-      "reported_days": 20,
+      "reported_days": 21,
       "history": [
         {
           "date": "2026-11-25",
@@ -7283,6 +7456,13 @@
           "min_price": 9100.0,
           "max_price": 9200.0,
           "modal_price": 9150.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9100.0,
+          "max_price": 9200.0,
+          "modal_price": 9150.0
         }
       ],
       "forecast_available": false
@@ -7293,15 +7473,15 @@
       "crop": "Soybean",
       "variety": "Yellow",
       "grade": "FAQ",
-      "latest_date": "2026-12-22",
-      "data_age_days": 2,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 7150.0,
-        "max_price": 7360.0,
-        "modal_price": 7250.0
+        "min_price": 7025.0,
+        "max_price": 7350.0,
+        "modal_price": 7225.0
       },
-      "reported_days": 21,
+      "reported_days": 22,
       "history": [
         {
           "date": "2026-11-25",
@@ -7449,6 +7629,13 @@
           "min_price": 7150.0,
           "max_price": 7360.0,
           "modal_price": 7250.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 7025.0,
+          "max_price": 7350.0,
+          "modal_price": 7225.0
         }
       ],
       "forecast_available": false
@@ -7614,15 +7801,15 @@
       "crop": "Cotton",
       "variety": "Desi",
       "grade": "Local",
-      "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "latest_date": "2026-12-24",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 9280.0,
+        "min_price": 9240.0,
         "max_price": 9350.0,
-        "modal_price": 9320.0
+        "modal_price": 9300.0
       },
-      "reported_days": 23,
+      "reported_days": 24,
       "history": [
         {
           "date": "2026-11-25",
@@ -7784,6 +7971,13 @@
           "min_price": 9280.0,
           "max_price": 9350.0,
           "modal_price": 9320.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9240.0,
+          "max_price": 9350.0,
+          "modal_price": 9300.0
         }
       ],
       "forecast_available": false
