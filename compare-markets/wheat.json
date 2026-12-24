@@ -4,20 +4,20 @@
   "markets": [
     {
       "market": "Nagpur",
-      "price": 3350.0,
-      "date": "2026-12-23",
+      "price": 3368.5,
+      "date": "2026-12-24",
       "data_age_days": 1
     },
     {
       "market": "Akola",
-      "price": 3165.0,
-      "date": "2026-12-23",
+      "price": 3190.0,
+      "date": "2026-12-24",
       "data_age_days": 1
     },
     {
       "market": "Amravati",
-      "price": 2787.0,
-      "date": "2026-12-23",
+      "price": 2805.0,
+      "date": "2026-12-24",
       "data_age_days": 1
     }
   ],

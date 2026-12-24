@@ -4,14 +4,14 @@
   "markets": [
     {
       "market": "Akola",
-      "price": 9575.0,
-      "date": "2026-12-23",
+      "price": 9675.0,
+      "date": "2026-12-24",
       "data_age_days": 1
     },
     {
       "market": "Amravati",
-      "price": 9312.0,
-      "date": "2026-12-23",
+      "price": 9325.0,
+      "date": "2026-12-24",
       "data_age_days": 1
     }
   ],

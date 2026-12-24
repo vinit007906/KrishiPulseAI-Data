@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "success",
-  "generated_at": "2026-12-24T19:12:16.500830+05:30",
+  "generated_at": "2026-12-25T01:38:06.876780+05:30",
   "days_requested": 30,
   "source": "AGMARKNET via India API (api.dharun.dev)",
   "price_unit": "INR per quintal",
-  "record_count": 943,
+  "record_count": 914,
   "series_count": 85,
   "issues": [],
   "note": "Reported market labels are not necessarily scientific cultivars. Missing days are not filled. No predictions are generated.",
@@ -17,22 +17,15 @@
       "variety": "Desi",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9500.0,
         "max_price": 9900.0,
         "modal_price": 9700.0
       },
-      "reported_days": 23,
+      "reported_days": 22,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 9575.0,
-          "max_price": 9700.0,
-          "modal_price": 9600.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -197,22 +190,15 @@
       "variety": "Desi",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9650.0,
         "max_price": 9700.0,
         "modal_price": 9675.0
       },
-      "reported_days": 25,
+      "reported_days": 24,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 9500.0,
-          "max_price": 9650.0,
-          "modal_price": 9600.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -391,22 +377,15 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 1000.0,
         "max_price": 2200.0,
         "modal_price": 1800.0
       },
-      "reported_days": 25,
+      "reported_days": 24,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2000.0,
-          "max_price": 3800.0,
-          "modal_price": 3000.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -585,22 +564,15 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 6325.0,
         "max_price": 7330.0,
         "modal_price": 7255.0
       },
-      "reported_days": 24,
+      "reported_days": 23,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7000.0,
-          "max_price": 8045.0,
-          "modal_price": 7900.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -772,7 +744,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2700.0,
@@ -966,22 +938,15 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-18",
-      "data_age_days": 6,
+      "data_age_days": 7,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2335.0,
         "max_price": 2525.0,
         "modal_price": 2430.0
       },
-      "reported_days": 2,
+      "reported_days": 1,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2475.0,
-          "max_price": 2600.0,
-          "modal_price": 2500.0
-        },
         {
           "date": "2026-12-18",
           "status": "reported",
@@ -999,22 +964,15 @@
       "variety": "Sharbati",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 3200.0,
         "max_price": 4150.0,
         "modal_price": 3675.0
       },
-      "reported_days": 21,
+      "reported_days": 20,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 3350.0,
-          "max_price": 4175.0,
-          "modal_price": 3700.0
-        },
         {
           "date": "2026-11-27",
           "status": "reported",
@@ -1165,7 +1123,7 @@
       "variety": "H-4(A) 27mm Fine",
       "grade": "FAQ",
       "latest_date": "2026-12-19",
-      "data_age_days": 5,
+      "data_age_days": 6,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9295.0,
@@ -1254,7 +1212,7 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-17",
-      "data_age_days": 7,
+      "data_age_days": 8,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 6700.0,
@@ -1322,7 +1280,7 @@
       "variety": "147 Average",
       "grade": "FAQ",
       "latest_date": "2026-12-17",
-      "data_age_days": 7,
+      "data_age_days": 8,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2680.0,
@@ -1383,7 +1341,7 @@
       "variety": "147 Average",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-16",
-      "data_age_days": 8,
+      "data_age_days": 9,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2550.0,
@@ -1416,22 +1374,15 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-01",
-      "data_age_days": 23,
+      "data_age_days": 24,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7200.0,
         "max_price": 7550.0,
         "modal_price": 7250.0
       },
-      "reported_days": 5,
+      "reported_days": 4,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7000.0,
-          "max_price": 7550.0,
-          "modal_price": 7250.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -1470,22 +1421,15 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 6800.0,
         "max_price": 7435.0,
         "modal_price": 7120.0
       },
-      "reported_days": 25,
+      "reported_days": 24,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7250.0,
-          "max_price": 7785.0,
-          "modal_price": 7520.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -1664,22 +1608,15 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2650.0,
         "max_price": 2870.0,
         "modal_price": 2760.0
       },
-      "reported_days": 19,
+      "reported_days": 18,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2615.0,
-          "max_price": 2840.0,
-          "modal_price": 2730.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -1816,7 +1753,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-22",
-      "data_age_days": 2,
+      "data_age_days": 3,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2550.0,
@@ -1842,7 +1779,7 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-18",
-      "data_age_days": 6,
+      "data_age_days": 7,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
@@ -1875,7 +1812,7 @@
       "variety": "Maharashtra 2189",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-18",
-      "data_age_days": 6,
+      "data_age_days": 7,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2366.0,
@@ -1908,7 +1845,7 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 6900.0,
@@ -2018,7 +1955,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-17",
-      "data_age_days": 7,
+      "data_age_days": 8,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2620.0,
@@ -2079,7 +2016,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2350.0,
@@ -2147,7 +2084,7 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-19",
-      "data_age_days": 5,
+      "data_age_days": 6,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9350.0,
@@ -2229,22 +2166,15 @@
       "variety": "Red",
       "grade": "Local",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 1200.0,
         "max_price": 3200.0,
         "modal_price": 2200.0
       },
-      "reported_days": 21,
+      "reported_days": 20,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2000.0,
-          "max_price": 3800.0,
-          "modal_price": 2900.0
-        },
         {
           "date": "2026-11-27",
           "status": "reported",
@@ -2395,7 +2325,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-11-27",
-      "data_age_days": 27,
+      "data_age_days": 28,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
@@ -2421,22 +2351,15 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-12",
-      "data_age_days": 12,
+      "data_age_days": 13,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
         "max_price": 7100.0,
         "modal_price": 7050.0
       },
-      "reported_days": 5,
+      "reported_days": 4,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7000.0,
-          "max_price": 7800.0,
-          "modal_price": 7400.0
-        },
         {
           "date": "2026-12-04",
           "status": "reported",
@@ -2475,22 +2398,15 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2700.0,
         "max_price": 2800.0,
         "modal_price": 2750.0
       },
-      "reported_days": 12,
+      "reported_days": 11,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2750.0,
-          "max_price": 2850.0,
-          "modal_price": 2800.0
-        },
         {
           "date": "2026-11-27",
           "status": "reported",
@@ -2578,22 +2494,15 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9200.0,
         "max_price": 9450.0,
         "modal_price": 9325.0
       },
-      "reported_days": 20,
+      "reported_days": 19,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 9200.0,
-          "max_price": 9400.0,
-          "modal_price": 9300.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -2737,22 +2646,15 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 6800.0,
         "max_price": 7302.0,
         "modal_price": 7051.0
       },
-      "reported_days": 20,
+      "reported_days": 19,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7450.0,
-          "max_price": 7750.0,
-          "modal_price": 7600.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -2896,22 +2798,15 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2610.0,
         "max_price": 3000.0,
         "modal_price": 2805.0
       },
-      "reported_days": 20,
+      "reported_days": 19,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2610.0,
-          "max_price": 3000.0,
-          "modal_price": 2805.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -3055,22 +2950,15 @@
       "variety": "Yellow",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 5500.0,
         "max_price": 5700.0,
         "modal_price": 5600.0
       },
-      "reported_days": 5,
+      "reported_days": 4,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 5500.0,
-          "max_price": 5700.0,
-          "modal_price": 5600.0
-        },
         {
           "date": "2026-12-06",
           "status": "reported",
@@ -3109,7 +2997,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-22",
-      "data_age_days": 2,
+      "data_age_days": 3,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2200.0,
@@ -3163,7 +3051,7 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-17",
-      "data_age_days": 7,
+      "data_age_days": 8,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
@@ -3273,7 +3161,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-14",
-      "data_age_days": 10,
+      "data_age_days": 11,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2700.0,
@@ -3362,7 +3250,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-10",
-      "data_age_days": 14,
+      "data_age_days": 15,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2400.0,
@@ -3395,22 +3283,15 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7135.0,
         "max_price": 7350.0,
         "modal_price": 7200.0
       },
-      "reported_days": 18,
+      "reported_days": 17,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7485.0,
-          "max_price": 7800.0,
-          "modal_price": 7600.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -3540,7 +3421,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-15",
-      "data_age_days": 9,
+      "data_age_days": 10,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9100.0,
@@ -3566,7 +3447,7 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-15",
-      "data_age_days": 9,
+      "data_age_days": 10,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 5780.0,
@@ -3641,22 +3522,15 @@
       "variety": "LRA",
       "grade": "FAQ",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9375.0,
         "max_price": 9400.0,
         "modal_price": 9390.0
       },
-      "reported_days": 19,
+      "reported_days": 18,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 9350.0,
-          "max_price": 9375.0,
-          "modal_price": 9360.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -3793,22 +3667,15 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7010.0,
         "max_price": 7390.0,
         "modal_price": 7380.0
       },
-      "reported_days": 20,
+      "reported_days": 19,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7300.0,
-          "max_price": 7800.0,
-          "modal_price": 7790.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -3952,7 +3819,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-09",
-      "data_age_days": 15,
+      "data_age_days": 16,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2680.0,
@@ -3977,15 +3844,15 @@
       "crop": "Cotton",
       "variety": "Other",
       "grade": "FAQ",
-      "latest_date": "2026-12-11",
-      "data_age_days": 13,
+      "latest_date": "2026-12-24",
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 8800.0,
-        "max_price": 8900.0,
-        "modal_price": 8850.0
+        "min_price": 9000.0,
+        "max_price": 9100.0,
+        "modal_price": 9050.0
       },
-      "reported_days": 3,
+      "reported_days": 4,
       "history": [
         {
           "date": "2026-12-08",
@@ -4007,6 +3874,13 @@
           "min_price": 8800.0,
           "max_price": 8900.0,
           "modal_price": 8850.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9000.0,
+          "max_price": 9100.0,
+          "modal_price": 9050.0
         }
       ],
       "forecast_available": false
@@ -4018,7 +3892,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-03",
-      "data_age_days": 21,
+      "data_age_days": 22,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 8500.0,
@@ -4050,15 +3924,15 @@
       "crop": "Soybean",
       "variety": "Other",
       "grade": "Local",
-      "latest_date": "2026-12-21",
-      "data_age_days": 3,
+      "latest_date": "2026-12-24",
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 6500.0,
-        "max_price": 7375.0,
-        "modal_price": 6938.0
+        "min_price": 7000.0,
+        "max_price": 7285.0,
+        "modal_price": 7143.0
       },
-      "reported_days": 10,
+      "reported_days": 11,
       "history": [
         {
           "date": "2026-11-26",
@@ -4129,6 +4003,13 @@
           "min_price": 6500.0,
           "max_price": 7375.0,
           "modal_price": 6938.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 7000.0,
+          "max_price": 7285.0,
+          "modal_price": 7143.0
         }
       ],
       "forecast_available": false
@@ -4139,15 +4020,15 @@
       "crop": "Wheat",
       "variety": "Other",
       "grade": "FAQ",
-      "latest_date": "2026-12-21",
-      "data_age_days": 3,
+      "latest_date": "2026-12-24",
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 2660.0,
-        "max_price": 2735.0,
-        "modal_price": 2678.0
+        "min_price": 2620.0,
+        "max_price": 2720.0,
+        "modal_price": 2670.0
       },
-      "reported_days": 8,
+      "reported_days": 9,
       "history": [
         {
           "date": "2026-11-26",
@@ -4204,6 +4085,13 @@
           "min_price": 2660.0,
           "max_price": 2735.0,
           "modal_price": 2678.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 2620.0,
+          "max_price": 2720.0,
+          "modal_price": 2670.0
         }
       ],
       "forecast_available": false
@@ -4214,23 +4102,16 @@
       "crop": "Soybean",
       "variety": "Yellow",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 7150.0,
-        "max_price": 7455.0,
-        "modal_price": 7370.0
+        "min_price": 7050.0,
+        "max_price": 7300.0,
+        "modal_price": 7250.0
       },
       "reported_days": 17,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7345.0,
-          "max_price": 7625.0,
-          "modal_price": 7450.0
-        },
         {
           "date": "2026-11-28",
           "status": "reported",
@@ -4342,6 +4223,13 @@
           "min_price": 7150.0,
           "max_price": 7455.0,
           "modal_price": 7370.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 7050.0,
+          "max_price": 7300.0,
+          "modal_price": 7250.0
         }
       ],
       "forecast_available": false
@@ -4353,22 +4241,15 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-18",
-      "data_age_days": 6,
+      "data_age_days": 7,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2610.0,
         "max_price": 2645.0,
         "modal_price": 2630.0
       },
-      "reported_days": 3,
+      "reported_days": 2,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2650.0,
-          "max_price": 2850.0,
-          "modal_price": 2700.0
-        },
         {
           "date": "2026-12-05",
           "status": "reported",
@@ -4393,7 +4274,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-10",
-      "data_age_days": 14,
+      "data_age_days": 15,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2350.0,
@@ -4440,22 +4321,15 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
         "max_price": 7270.0,
         "modal_price": 7119.0
       },
-      "reported_days": 7,
+      "reported_days": 6,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7735.0,
-          "max_price": 7760.0,
-          "modal_price": 7751.0
-        },
         {
           "date": "2026-11-30",
           "status": "reported",
@@ -4508,7 +4382,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2750.0,
@@ -4562,7 +4436,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-02",
-      "data_age_days": 22,
+      "data_age_days": 23,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2550.0,
@@ -4588,7 +4462,7 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-04",
-      "data_age_days": 20,
+      "data_age_days": 21,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 4000.0,
@@ -4621,7 +4495,7 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-18",
-      "data_age_days": 6,
+      "data_age_days": 7,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7200.0,
@@ -4668,7 +4542,7 @@
       "variety": "Yellow",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-12",
-      "data_age_days": 12,
+      "data_age_days": 13,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 4000.0,
@@ -4694,7 +4568,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-12",
-      "data_age_days": 12,
+      "data_age_days": 13,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2850.0,
@@ -4727,7 +4601,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-04",
-      "data_age_days": 20,
+      "data_age_days": 21,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2600.0,
@@ -4752,15 +4626,15 @@
       "crop": "Cotton",
       "variety": "Other",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 9100.0,
-        "max_price": 9360.0,
-        "modal_price": 9230.0
+        "min_price": 9150.0,
+        "max_price": 9370.0,
+        "modal_price": 9260.0
       },
-      "reported_days": 11,
+      "reported_days": 12,
       "history": [
         {
           "date": "2026-11-26",
@@ -4838,6 +4712,13 @@
           "min_price": 9100.0,
           "max_price": 9360.0,
           "modal_price": 9230.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9150.0,
+          "max_price": 9370.0,
+          "modal_price": 9260.0
         }
       ],
       "forecast_available": false
@@ -4849,7 +4730,7 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 6950.0,
@@ -4882,22 +4763,15 @@
       "variety": "Red",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 3000.0,
         "max_price": 3000.0,
         "modal_price": 3000.0
       },
-      "reported_days": 20,
+      "reported_days": 19,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 4000.0,
-          "max_price": 4500.0,
-          "modal_price": 4250.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -5041,7 +4915,7 @@
       "variety": "White",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2000.0,
@@ -5067,7 +4941,7 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-07",
-      "data_age_days": 17,
+      "data_age_days": 18,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
@@ -5093,22 +4967,15 @@
       "variety": "Local",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2000.0,
         "max_price": 2500.0,
         "modal_price": 2350.0
       },
-      "reported_days": 21,
+      "reported_days": 20,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 4000.0,
-          "max_price": 4500.0,
-          "modal_price": 4350.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -5259,22 +5126,15 @@
       "variety": "Desi",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9000.0,
         "max_price": 9350.0,
         "modal_price": 9200.0
       },
-      "reported_days": 26,
+      "reported_days": 25,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 9050.0,
-          "max_price": 9250.0,
-          "modal_price": 9150.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -5460,22 +5320,15 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
         "max_price": 7376.0,
         "modal_price": 7100.0
       },
-      "reported_days": 25,
+      "reported_days": 24,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 6500.0,
-          "max_price": 7701.0,
-          "modal_price": 6950.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -5654,7 +5507,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-21",
-      "data_age_days": 3,
+      "data_age_days": 4,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2701.0,
@@ -5756,23 +5609,16 @@
       "crop": "Cotton",
       "variety": "Desi",
       "grade": "Local",
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 9150.0,
-        "max_price": 9400.0,
-        "modal_price": 9250.0
+        "min_price": 9200.0,
+        "max_price": 9350.0,
+        "modal_price": 9275.0
       },
       "reported_days": 20,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 9100.0,
-          "max_price": 9400.0,
-          "modal_price": 9250.0
-        },
         {
           "date": "2026-11-28",
           "status": "reported",
@@ -5905,6 +5751,13 @@
           "min_price": 9150.0,
           "max_price": 9400.0,
           "modal_price": 9250.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9200.0,
+          "max_price": 9350.0,
+          "modal_price": 9275.0
         }
       ],
       "forecast_available": false
@@ -5916,22 +5769,15 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-20",
-      "data_age_days": 4,
+      "data_age_days": 5,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
         "max_price": 7100.0,
         "modal_price": 7050.0
       },
-      "reported_days": 9,
+      "reported_days": 8,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7300.0,
-          "max_price": 7600.0,
-          "modal_price": 7450.0
-        },
         {
           "date": "2026-11-28",
           "status": "reported",
@@ -5997,15 +5843,15 @@
       "crop": "Cotton",
       "variety": "Other",
       "grade": "Local",
-      "latest_date": "2026-12-17",
-      "data_age_days": 7,
+      "latest_date": "2026-12-24",
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 9000.0,
-        "max_price": 9200.0,
-        "modal_price": 9100.0
+        "min_price": 9100.0,
+        "max_price": 9300.0,
+        "modal_price": 9200.0
       },
-      "reported_days": 3,
+      "reported_days": 4,
       "history": [
         {
           "date": "2026-12-03",
@@ -6027,6 +5873,13 @@
           "min_price": 9000.0,
           "max_price": 9200.0,
           "modal_price": 9100.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9100.0,
+          "max_price": 9300.0,
+          "modal_price": 9200.0
         }
       ],
       "forecast_available": false
@@ -6038,22 +5891,15 @@
       "variety": "Red",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2000.0,
         "max_price": 3000.0,
         "modal_price": 2750.0
       },
-      "reported_days": 22,
+      "reported_days": 21,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 3000.0,
-          "max_price": 4000.0,
-          "modal_price": 3750.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -6211,22 +6057,15 @@
       "variety": "White",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 1500.0,
         "max_price": 2500.0,
         "modal_price": 2250.0
       },
-      "reported_days": 22,
+      "reported_days": 21,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 3000.0,
-          "max_price": 3500.0,
-          "modal_price": 3375.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -6384,22 +6223,15 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
         "max_price": 7350.0,
         "modal_price": 7262.0
       },
-      "reported_days": 25,
+      "reported_days": 24,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7400.0,
-          "max_price": 8000.0,
-          "modal_price": 7850.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -6578,22 +6410,15 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2700.0,
         "max_price": 3150.0,
         "modal_price": 3037.0
       },
-      "reported_days": 26,
+      "reported_days": 25,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2800.0,
-          "max_price": 3136.0,
-          "modal_price": 3052.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -6779,22 +6604,15 @@
       "variety": "Sharbati",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 3400.0,
         "max_price": 3800.0,
         "modal_price": 3700.0
       },
-      "reported_days": 26,
+      "reported_days": 25,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 3400.0,
-          "max_price": 3800.0,
-          "modal_price": 3700.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -6980,7 +6798,7 @@
       "variety": "H-4(A) 27mm Fine",
       "grade": "FAQ",
       "latest_date": "2026-12-16",
-      "data_age_days": 8,
+      "data_age_days": 9,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9000.0,
@@ -7012,23 +6830,16 @@
       "crop": "Cotton",
       "variety": "Other",
       "grade": "FAQ",
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 9050.0,
+        "min_price": 9000.0,
         "max_price": 9300.0,
         "modal_price": 9200.0
       },
       "reported_days": 19,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 8800.0,
-          "max_price": 9150.0,
-          "modal_price": 9050.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -7154,6 +6965,13 @@
           "min_price": 9050.0,
           "max_price": 9300.0,
           "modal_price": 9200.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 9000.0,
+          "max_price": 9300.0,
+          "modal_price": 9200.0
         }
       ],
       "forecast_available": false
@@ -7165,7 +6983,7 @@
       "variety": "Unhali",
       "grade": "Local",
       "latest_date": "2026-12-23",
-      "data_age_days": 1,
+      "data_age_days": 2,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2000.0,
@@ -7282,7 +7100,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-12",
-      "data_age_days": 12,
+      "data_age_days": 13,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9100.0,
@@ -7308,22 +7126,15 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9100.0,
         "max_price": 9200.0,
         "modal_price": 9150.0
       },
-      "reported_days": 21,
+      "reported_days": 20,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 8800.0,
-          "max_price": 9100.0,
-          "modal_price": 9000.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -7474,22 +7285,15 @@
       "variety": "Yellow",
       "grade": "FAQ",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7025.0,
         "max_price": 7350.0,
         "modal_price": 7225.0
       },
-      "reported_days": 22,
+      "reported_days": 21,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 7501.0,
-          "max_price": 7895.0,
-          "modal_price": 7725.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -7647,22 +7451,15 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-22",
-      "data_age_days": 2,
+      "data_age_days": 3,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2625.0,
         "max_price": 2625.0,
         "modal_price": 2625.0
       },
-      "reported_days": 12,
+      "reported_days": 11,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 2730.0,
-          "max_price": 2730.0,
-          "modal_price": 2730.0
-        },
         {
           "date": "2026-11-27",
           "status": "reported",
@@ -7750,7 +7547,7 @@
       "variety": "Other",
       "grade": "Non-FAQ",
       "latest_date": "2026-12-02",
-      "data_age_days": 22,
+      "data_age_days": 23,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2600.0,
@@ -7776,7 +7573,7 @@
       "variety": "Desi",
       "grade": "FAQ",
       "latest_date": "2026-12-07",
-      "data_age_days": 17,
+      "data_age_days": 18,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9000.0,
@@ -7802,22 +7599,15 @@
       "variety": "Desi",
       "grade": "Local",
       "latest_date": "2026-12-24",
-      "data_age_days": 0,
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9240.0,
         "max_price": 9350.0,
         "modal_price": 9300.0
       },
-      "reported_days": 24,
+      "reported_days": 23,
       "history": [
-        {
-          "date": "2026-11-25",
-          "status": "reported",
-          "min_price": 9400.0,
-          "max_price": 9560.0,
-          "modal_price": 9480.0
-        },
         {
           "date": "2026-11-26",
           "status": "reported",
@@ -7988,15 +7778,15 @@
       "crop": "Soybean",
       "variety": "Yellow",
       "grade": "FAQ",
-      "latest_date": "2026-12-19",
-      "data_age_days": 5,
+      "latest_date": "2026-12-24",
+      "data_age_days": 1,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 6000.0,
-        "max_price": 7300.0,
-        "modal_price": 7050.0
+        "min_price": 6800.0,
+        "max_price": 7380.0,
+        "modal_price": 7150.0
       },
-      "reported_days": 10,
+      "reported_days": 11,
       "history": [
         {
           "date": "2026-11-28",
@@ -8067,6 +7857,13 @@
           "min_price": 6000.0,
           "max_price": 7300.0,
           "modal_price": 7050.0
+        },
+        {
+          "date": "2026-12-24",
+          "status": "reported",
+          "min_price": 6800.0,
+          "max_price": 7380.0,
+          "modal_price": 7150.0
         }
       ],
       "forecast_available": false
@@ -8078,7 +7875,7 @@
       "variety": "Other",
       "grade": "FAQ",
       "latest_date": "2026-12-19",
-      "data_age_days": 5,
+      "data_age_days": 6,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 2700.0,
@@ -8153,7 +7950,7 @@
       "variety": "Other",
       "grade": "Local",
       "latest_date": "2026-12-01",
-      "data_age_days": 23,
+      "data_age_days": 24,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 9100.0,
@@ -8193,7 +7990,7 @@
       "variety": "Yellow",
       "grade": "Local",
       "latest_date": "2026-12-01",
-      "data_age_days": 23,
+      "data_age_days": 24,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7300.0,
