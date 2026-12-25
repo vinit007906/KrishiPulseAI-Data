@@ -4,19 +4,19 @@
   "markets": [
     {
       "market": "Akola",
-      "price": 9675.0,
-      "date": "2026-12-24",
+      "price": 9525.0,
+      "date": "2026-12-25",
       "data_age_days": 1
     },
     {
       "market": "Amravati",
       "price": 9325.0,
       "date": "2026-12-24",
-      "data_age_days": 1
+      "data_age_days": 2
     }
   ],
   "highest_recorded_price_market": "Akola",
   "historical_demo": false,
-  "same_date": true,
+  "same_date": false,
   "note": "Prices may be from different dates. Verify current prices before selling."
 }
