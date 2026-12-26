@@ -6,19 +6,19 @@
       "market": "Nagpur",
       "price": 7262.0,
       "date": "2026-12-24",
-      "data_age_days": 2
+      "data_age_days": 3
     },
     {
       "market": "Akola",
       "price": 7190.0,
       "date": "2026-12-25",
-      "data_age_days": 1
+      "data_age_days": 2
     },
     {
       "market": "Amravati",
       "price": 7051.0,
       "date": "2026-12-24",
-      "data_age_days": 2
+      "data_age_days": 3
     }
   ],
   "highest_recorded_price_market": "Nagpur",
