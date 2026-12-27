@@ -2,13 +2,9 @@
   "market": "Akola",
   "crop": "Onion",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-23",
+  "latest_data_date": "2026-12-26",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-09-26",
-      "price": 3500.0
-    },
     {
       "date": "2026-09-28",
       "price": 3000.0
@@ -280,6 +276,10 @@
     {
       "date": "2026-12-23",
       "price": 1800.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 1700.0
     }
   ]
 }

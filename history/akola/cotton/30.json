@@ -2,13 +2,9 @@
   "market": "Akola",
   "crop": "Cotton",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-25",
+  "latest_data_date": "2026-12-26",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-11-26",
-      "price": 9600.0
-    },
     {
       "date": "2026-11-27",
       "price": 9500.0
@@ -104,6 +100,10 @@
     {
       "date": "2026-12-25",
       "price": 9525.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 9625.0
     }
   ]
 }
