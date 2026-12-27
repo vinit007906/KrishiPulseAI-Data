@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "status": "success",
-  "generated_at": "2026-12-27T18:32:38.541376+05:30",
+  "generated_at": "2026-12-27T23:57:39.172734+05:30",
   "days_requested": 30,
   "source": "AGMARKNET via India API (api.dharun.dev)",
   "price_unit": "INR per quintal",
-  "record_count": 881,
+  "record_count": 884,
   "series_count": 84,
   "issues": [],
   "note": "Reported market labels are not necessarily scientific cultivars. Missing days are not filled. No predictions are generated.",
@@ -2846,15 +2846,15 @@
       "crop": "Soybean",
       "variety": "Yellow",
       "grade": "Non-FAQ",
-      "latest_date": "2026-12-23",
-      "data_age_days": 4,
+      "latest_date": "2026-12-27",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 5500.0,
+        "min_price": 5300.0,
         "max_price": 5700.0,
-        "modal_price": 5600.0
+        "modal_price": 5500.0
       },
-      "reported_days": 4,
+      "reported_days": 5,
       "history": [
         {
           "date": "2026-12-06",
@@ -2883,6 +2883,13 @@
           "min_price": 5500.0,
           "max_price": 5700.0,
           "modal_price": 5600.0
+        },
+        {
+          "date": "2026-12-27",
+          "status": "reported",
+          "min_price": 5300.0,
+          "max_price": 5700.0,
+          "modal_price": 5500.0
         }
       ],
       "forecast_available": false
@@ -5415,15 +5422,15 @@
       "crop": "Cotton",
       "variety": "Desi",
       "grade": "Local",
-      "latest_date": "2026-12-24",
-      "data_age_days": 3,
+      "latest_date": "2026-12-27",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
-        "min_price": 9200.0,
-        "max_price": 9350.0,
-        "modal_price": 9275.0
+        "min_price": 9300.0,
+        "max_price": 9400.0,
+        "modal_price": 9350.0
       },
-      "reported_days": 20,
+      "reported_days": 21,
       "history": [
         {
           "date": "2026-11-28",
@@ -5564,6 +5571,13 @@
           "min_price": 9200.0,
           "max_price": 9350.0,
           "modal_price": 9275.0
+        },
+        {
+          "date": "2026-12-27",
+          "status": "reported",
+          "min_price": 9300.0,
+          "max_price": 9400.0,
+          "modal_price": 9350.0
         }
       ],
       "forecast_available": false
@@ -5574,15 +5588,15 @@
       "crop": "Soybean",
       "variety": "Other",
       "grade": "Local",
-      "latest_date": "2026-12-20",
-      "data_age_days": 7,
+      "latest_date": "2026-12-27",
+      "data_age_days": 0,
       "latest_status": "reported",
       "latest_prices": {
         "min_price": 7000.0,
-        "max_price": 7100.0,
-        "modal_price": 7050.0
+        "max_price": 7325.0,
+        "modal_price": 7200.0
       },
-      "reported_days": 8,
+      "reported_days": 9,
       "history": [
         {
           "date": "2026-11-28",
@@ -5639,6 +5653,13 @@
           "min_price": 7000.0,
           "max_price": 7100.0,
           "modal_price": 7050.0
+        },
+        {
+          "date": "2026-12-27",
+          "status": "reported",
+          "min_price": 7000.0,
+          "max_price": 7325.0,
+          "modal_price": 7200.0
         }
       ],
       "forecast_available": false
