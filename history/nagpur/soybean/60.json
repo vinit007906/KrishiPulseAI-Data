@@ -2,17 +2,9 @@
   "market": "Nagpur",
   "crop": "Soybean",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-26",
+  "latest_data_date": "2026-12-28",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-10-28",
-      "price": 6777.0
-    },
-    {
-      "date": "2026-10-29",
-      "price": 6825.0
-    },
     {
       "date": "2026-10-30",
       "price": 6675.0
@@ -172,6 +164,10 @@
     {
       "date": "2026-12-26",
       "price": 7298.0
+    },
+    {
+      "date": "2026-12-28",
+      "price": 7282.0
     }
   ]
 }

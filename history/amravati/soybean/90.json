@@ -2,17 +2,9 @@
   "market": "Amravati",
   "crop": "Soybean",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-26",
+  "latest_data_date": "2026-12-28",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-09-28",
-      "price": 5500.0
-    },
-    {
-      "date": "2026-09-29",
-      "price": 5250.0
-    },
     {
       "date": "2026-09-30",
       "price": 5700.0
@@ -252,6 +244,10 @@
     {
       "date": "2026-12-26",
       "price": 7262.0
+    },
+    {
+      "date": "2026-12-28",
+      "price": 7275.0
     }
   ]
 }

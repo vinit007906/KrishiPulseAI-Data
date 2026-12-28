@@ -2,17 +2,9 @@
   "market": "Akola",
   "crop": "Wheat",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-26",
+  "latest_data_date": "2026-12-28",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-10-28",
-      "price": 3502.5
-    },
-    {
-      "date": "2026-10-29",
-      "price": 3505.0
-    },
     {
       "date": "2026-10-30",
       "price": 3545.0
@@ -192,6 +184,10 @@
     {
       "date": "2026-12-26",
       "price": 2825.0
+    },
+    {
+      "date": "2026-12-28",
+      "price": 3297.5
     }
   ]
 }

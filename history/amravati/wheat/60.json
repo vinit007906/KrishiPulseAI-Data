@@ -2,17 +2,9 @@
   "market": "Amravati",
   "crop": "Wheat",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-26",
+  "latest_data_date": "2026-12-28",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-10-28",
-      "price": 2750.0
-    },
-    {
-      "date": "2026-10-29",
-      "price": 2750.0
-    },
     {
       "date": "2026-10-30",
       "price": 2730.0
@@ -160,6 +152,10 @@
     {
       "date": "2026-12-26",
       "price": 2805.0
+    },
+    {
+      "date": "2026-12-28",
+      "price": 2806.0
     }
   ]
 }
