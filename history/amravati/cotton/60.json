@@ -2,7 +2,7 @@
   "market": "Amravati",
   "crop": "Cotton",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-29",
+  "latest_data_date": "2026-12-30",
   "historical_demo": false,
   "history": [
     {
@@ -132,6 +132,10 @@
     {
       "date": "2026-12-29",
       "price": 9350.0
+    },
+    {
+      "date": "2026-12-30",
+      "price": 9250.0
     }
   ]
 }
