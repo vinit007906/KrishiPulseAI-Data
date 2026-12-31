@@ -2,13 +2,9 @@
   "market": "Nagpur",
   "crop": "Onion",
   "price_unit": "INR per quintal",
-  "latest_data_date": "2026-12-30",
+  "latest_data_date": "2026-12-31",
   "historical_demo": false,
   "history": [
-    {
-      "date": "2026-12-01",
-      "price": 3562.5
-    },
     {
       "date": "2026-12-02",
       "price": 3562.5
@@ -92,6 +88,10 @@
     {
       "date": "2026-12-30",
       "price": 2375.0
+    },
+    {
+      "date": "2026-12-31",
+      "price": 2500.0
     }
   ]
 }
