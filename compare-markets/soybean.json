@@ -3,26 +3,26 @@
   "price_unit": "INR per quintal",
   "markets": [
     {
+      "market": "Nagpur",
+      "price": 7512.0,
+      "date": "2027-01-01",
+      "data_age_days": 1
+    },
+    {
       "market": "Akola",
       "price": 7400.0,
       "date": "2026-12-31",
-      "data_age_days": 1
-    },
-    {
-      "market": "Nagpur",
-      "price": 7314.0,
-      "date": "2026-12-31",
-      "data_age_days": 1
+      "data_age_days": 2
     },
     {
       "market": "Amravati",
-      "price": 7300.0,
-      "date": "2026-12-31",
+      "price": 7325.0,
+      "date": "2027-01-01",
       "data_age_days": 1
     }
   ],
-  "highest_recorded_price_market": "Akola",
+  "highest_recorded_price_market": "Nagpur",
   "historical_demo": false,
-  "same_date": true,
+  "same_date": false,
   "note": "Prices may be from different dates. Verify current prices before selling."
 }

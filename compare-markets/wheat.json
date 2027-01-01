@@ -4,25 +4,25 @@
   "markets": [
     {
       "market": "Nagpur",
-      "price": 3382.0,
-      "date": "2026-12-31",
+      "price": 3387.5,
+      "date": "2027-01-01",
       "data_age_days": 1
     },
     {
       "market": "Akola",
       "price": 3172.5,
       "date": "2026-12-31",
-      "data_age_days": 1
+      "data_age_days": 2
     },
     {
       "market": "Amravati",
-      "price": 2807.0,
-      "date": "2026-12-31",
+      "price": 2805.0,
+      "date": "2027-01-01",
       "data_age_days": 1
     }
   ],
   "highest_recorded_price_market": "Nagpur",
   "historical_demo": false,
-  "same_date": true,
+  "same_date": false,
   "note": "Prices may be from different dates. Verify current prices before selling."
 }
